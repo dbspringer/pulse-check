@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.2
+
+- Bump Interface to 120107 for patch 12.1.7 — verified compatible, no code changes
+
 ## 1.8.1
 
 - Bump Interface to 120105 for patch 12.1.5 — verified compatible, no code changes
